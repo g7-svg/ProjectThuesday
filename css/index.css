@@ -1,0 +1,117 @@
+@font-face {
+font-family: "robot";
+src:url("../fonts/Roboto-Regular.ttf")
+}
+
+*{
+margin:0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.titlePage {
+min-height: 100vh;
+background-image:url(../images/img1.jpg) ;
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.titlePage_title, .titlePage_txt {
+color: white;
+font-family: "robot";
+}
+
+.titlePage_title {
+font-size: 25px;
+text-align: center;
+padding-top: 90px;
+}
+
+.titlePage_txt  {
+width: 40%;
+margin-left: 100px;
+margin-top:70px ;
+}
+
+.txt_title {
+font-size: 72px;
+}
+
+span {
+font-size: 40px;
+color: lightslategray;
+}
+
+.titlePage_loren {
+font-size: 28px;
+}
+
+.gallery_txt {
+width: 70%;
+margin: auto;
+margin-top: 30px;
+display: flex;
+justify-content: space-between;
+margin-bottom: 30px;
+}
+
+.gallery_txt_title {
+font-family: robot;
+font-size:36px ;
+font-weight: 100;margin-bottom: 30px;
+}
+
+.gallery_txt_paragrapg {
+font-family: robot;
+font-size: 24px;
+width: 70%;
+color:gray;
+}
+
+.gallery_images {
+width: 70%;
+margin: auto;
+display: flex;
+margin-bottom: 30px;
+}
+
+.twoimages {
+display: flex;
+flex-direction: column;
+margin-left: 10px;
+}
+
+.img1 {
+width:60%;
+margin-right: 10px;
+}
+
+.img3{
+margin-top: 20px;
+}
+
+.podval {
+min-height: 40vh;
+background-image: url("../images/img3.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+color: white;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-family: robot;
+}
+
+.podval_title{
+border: 4px solid white;
+font-size: 36px;
+margin-bottom: 5px;
+}
+
+.podval_txt{
+font-size: 24px;
+text-align: center;
+width: 40%;
+margin-top: 5px;
+}
